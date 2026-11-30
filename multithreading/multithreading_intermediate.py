@@ -28,14 +28,14 @@
 
 
 #Create a daemon thread and observe what happens when the main thread finishes execution.
-import threading, time
-def background_task():
-    while True:
-        print("Daemon thread is running...")
-        time.sleep(1)
-t1 = threading.Thread(target=background_task)
-t1.daemon = True
-t1.start()
-print("Main thread is running...")
-time.sleep(3)
-print("Main thread has finished execution!")
+# import threading, time
+# def background_task():
+#     while True:
+#         print("Daemon thread is running...")
+#         time.sleep(1)
+# t1 = threading.Thread(target=background_task)
+# t1.daemon = True
+# t1.start()
+# print("Main thread is running...")
+# time.sleep(3)
+# print("Main thread has finished execution!")
